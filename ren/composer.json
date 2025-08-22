@@ -1,0 +1,19 @@
+{
+    "name": "rog/ren",
+    "autoload": {
+        "psr-4": {
+            "Rog\\Ren\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "HABBIE-MARIA-EUGENE",
+            "email": "meugenem1409@gmail.com"
+        }
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.6",
+        "mongodb/mongodb": "2.0",
+        "predis/predis": "^3.2"
+    }
+}
